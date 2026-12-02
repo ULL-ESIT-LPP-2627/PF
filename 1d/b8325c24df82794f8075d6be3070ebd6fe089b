@@ -1,0 +1,28 @@
+closures/01.objects.rb
+  h_4a84d4d9fc7deb 1-62
+closures/02.closures.rb
+  h_4a84d4d9fc7deb 1-17
+closures/03.implicit.rb
+  h_4a84d4d9fc7deb 1-17
+closures/04.return_object.rb
+  h_4a84d4d9fc7deb 1-10
+closures/05.lambda_object.rb
+  h_4a84d4d9fc7deb 1-12
+closures/06.pow_of_two.rb
+  h_4a84d4d9fc7deb 1-12
+closures/07.notation.rb
+  h_4a84d4d9fc7deb 1-14
+closures/08.sentences.rb
+  h_4a84d4d9fc7deb 1-25
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "1db8325c24df82794f8075d6be3070ebd6fe089b",
+  "prompts": {},
+  "humans": {
+    "h_4a84d4d9fc7deb": {
+      "author": "Coromoto León <cleon@ull.edu.es>"
+    }
+  }
+}
