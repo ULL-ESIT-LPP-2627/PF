@@ -1,0 +1,26 @@
+bloques/00.precedencia.rb
+  h_4a84d4d9fc7deb 1-7
+bloques/01.iterator.rb
+  h_4a84d4d9fc7deb 1-8
+bloques/02.listas.rb
+  h_4a84d4d9fc7deb 1-35
+bloques/03.block.rb
+  h_4a84d4d9fc7deb 1-37
+bloques/04.return.rb
+  h_4a84d4d9fc7deb 1-12
+bloques/05.fib.rb
+  h_4a84d4d9fc7deb 1-35
+bloques/06.hof.rb
+  h_4a84d4d9fc7deb 1-23
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "17dedfeaf5a9d83d01915826361307a82da248f5",
+  "prompts": {},
+  "humans": {
+    "h_4a84d4d9fc7deb": {
+      "author": "Coromoto León <cleon@ull.edu.es>"
+    }
+  }
+}
