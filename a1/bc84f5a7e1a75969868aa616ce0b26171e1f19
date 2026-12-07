@@ -1,0 +1,38 @@
+metaprogramacion/01.definiciones.rb
+  h_4a84d4d9fc7deb 1-52
+metaprogramacion/02.antepasados.rb
+  h_4a84d4d9fc7deb 1-37
+metaprogramacion/03.Module_Class.rb
+  h_4a84d4d9fc7deb 1-12
+metaprogramacion/04.extend.rb
+  h_4a84d4d9fc7deb 1-22
+metaprogramacion/05.eval.rb
+  h_4a84d4d9fc7deb 1-5
+metaprogramacion/06.eval_binding.rb
+  h_4a84d4d9fc7deb 1-22
+metaprogramacion/07.eval_proc.rb
+  h_4a84d4d9fc7deb 1-24
+metaprogramacion/08.instance_eval.rb
+  h_4a84d4d9fc7deb 1-25
+metaprogramacion/09.class_eval.rb
+  h_4a84d4d9fc7deb 1-16
+metaprogramacion/10.receta/01.attr_accessors.rb
+  h_4a84d4d9fc7deb 1-35
+metaprogramacion/10.receta/02.yield.rb
+  h_4a84d4d9fc7deb 1-50
+metaprogramacion/10.receta/03.instance_eval.rb
+  h_4a84d4d9fc7deb 1-50
+metaprogramacion/10.receta/04.receta.rb
+  h_4a84d4d9fc7deb 1-55
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "a1bc84f5a7e1a75969868aa616ce0b26171e1f19",
+  "prompts": {},
+  "humans": {
+    "h_4a84d4d9fc7deb": {
+      "author": "Coromoto León <cleon@ull.edu.es>"
+    }
+  }
+}
